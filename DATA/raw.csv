@@ -10,6 +10,7 @@ id,node_id,name,full_name,private,html_url,description,fork
 7567351,MDEwOlJlcG9zaXRvcnk3NTY3MzUx,raspberryio,python/raspberryio,False,https://github.com/python/raspberryio,Source code for raspberry.io,False
 8930173,MDEwOlJlcG9zaXRvcnk4OTMwMTcz,pycon-code-of-conduct,python/pycon-code-of-conduct,False,https://github.com/python/pycon-code-of-conduct,pycon code of conduct,False
 13414105,MDEwOlJlcG9zaXRvcnkxMzQxNDEwNQ==,peps,python/peps,False,https://github.com/python/peps,Python Enhancement Proposals,False
+15926039,MDEwOlJlcG9zaXRvcnkxNTkyNjAzOQ==,packaging.python.org,python/packaging.python.org,False,https://github.com/python/packaging.python.org,Python Packaging User Guide,False
 23242304,MDEwOlJlcG9zaXRvcnkyMzI0MjMwNA==,psf-salt,python/psf-salt,False,https://github.com/python/psf-salt,PSF infrastructure configuration,False
 23553472,MDEwOlJlcG9zaXRvcnkyMzU1MzQ3Mg==,docsbuild-scripts,python/docsbuild-scripts,False,https://github.com/python/docsbuild-scripts,Scripts for building the documentation on docs.python.org,False
 24216135,MDEwOlJlcG9zaXRvcnkyNDIxNjEzNQ==,planet,python/planet,False,https://github.com/python/planet,Configuration for Python planets,False
@@ -54,7 +55,7 @@ id,node_id,name,full_name,private,html_url,description,fork
 154145163,MDEwOlJlcG9zaXRvcnkxNTQxNDUxNjM=,python-docs-zh-cn,python/python-docs-zh-cn,False,https://github.com/python/python-docs-zh-cn,Simplified Chinese translation of the Python documentation,False
 165752308,MDEwOlJlcG9zaXRvcnkxNjU3NTIzMDg=,mypy_extensions,python/mypy_extensions,False,https://github.com/python/mypy_extensions,Extensions for mypy,False
 170376737,MDEwOlJlcG9zaXRvcnkxNzAzNzY3Mzc=,steering-council,python/steering-council,False,https://github.com/python/steering-council,Communications from the Steering Council,False
-172050043,MDEwOlJlcG9zaXRvcnkxNzIwNTAwNDM=,codespeed,python/codespeed,False,https://github.com/python/codespeed,A fork of Codespeed that includes the instances run at https://speed.python.org/ and https://speed.pypy.org,True
+172050043,MDEwOlJlcG9zaXRvcnkxNzIwNTAwNDM=,codespeed,python/codespeed,False,https://github.com/python/codespeed,A fork of Codespeed that includes the instances run at https://speed.python.org/ and https://speed.pypy.org,False
 182553592,MDEwOlJlcG9zaXRvcnkxODI1NTM1OTI=,python-docs-it,python/python-docs-it,False,https://github.com/python/python-docs-it,Italian translation of the Python documentation.,False
 185224402,MDEwOlJlcG9zaXRvcnkxODUyMjQ0MDI=,python-docs-es,python/python-docs-es,False,https://github.com/python/python-docs-es,Spanish translation of the Python documentation.,False
 189480743,MDEwOlJlcG9zaXRvcnkxODk0ODA3NDM=,cherry-picker,python/cherry-picker,False,https://github.com/python/cherry-picker,🐍🍒⛏ Utility script for backporting/cherry-picking CPython changes from master into one of the maintenance branches.,False
